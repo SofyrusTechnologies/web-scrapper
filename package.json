@@ -35,7 +35,7 @@
     "https-proxy-agent": "^7.0.5",
     "json2csv": "^6.0.0-alpha.2",
     "path": "^0.12.7",
-    "playwright": "^1.47.1",
+    "playwright": "^1.56.1",
     "proxy-agent": "^6.4.0",
     "reflect-metadata": "^0.2.0",
     "rxjs": "^7.8.1",
